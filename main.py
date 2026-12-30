@@ -40,7 +40,7 @@ def main() -> None:
     for name in ("output.txt", "entry.txt", "result.txt"):
         with open(os.path.join("/output", name), "w", encoding="utf-8") as fh:
             fh.write(body)
-    print(f"kept {len(kept)} of {len(lines)} lines")
+    print(f"kept {len(kept)} of {len(lines)} lines in /output/output.txt")
 
 
 if __name__ == "__main__":
